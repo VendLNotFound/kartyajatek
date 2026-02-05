@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memória Játék</title>
+    <link rel="stylesheet" href="kartyajatek.css">
+</head>
+
+<body>
+    <!-- Konfetti canvas elem -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Játék fejléc az idővel és statisztikákkal -->
+    <div class="header">
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Idő:</span>
+                <span id="timer">0:00</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Kattintások:</span>
+                <span id="clicks">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Hibák:</span>
+                <span id="errors">0</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Játéktér a kártyákkal -->
+    <div class="game-container">
+        <div id="game-board" class="game-board">
+            <!-- A kártyák JavaScript-tel generálódnak -->
+        </div>
+    </div>
+
+    <!-- Játék vége felület (kezdetben rejtett) -->
+    <div id="game-over" class="game-over hidden">
+        <div class="game-over-content">
+            <h2>Gratulálok! 🎉</h2>
+            <p>Sikeresen megtaláltad az összes párt!</p>
+            <div class="final-stats">
+                <p><strong>Eltelt idő:</strong> <span id="final-time"></span></p>
+                <p><strong>Összes kattintás:</strong> <span id="final-clicks"></span></p>
+                <p><strong>Hibák száma:</strong> <span id="final-errors"></span></p>
+            </div>
+            <button id="restart-btn" class="restart-btn">Új játék</button>
+        </div>
+    </div>
+
+    <script src="kartyajatek.js"></script>
+</body>
+
+</html>
